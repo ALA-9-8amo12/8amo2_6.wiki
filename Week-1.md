@@ -25,6 +25,7 @@ Geen
 Ik ben verder gaan werken aan de interview vragen en ben verder gegaan met behoefteanalyse, 
 
 **Wat ga je vandaag doen?**
+
 zorgen dat alle interview vragen af zijn en kijken of ik nog wat kan doen aan behoefteanalyse, sommige
 kunnen namelijk alleen beantwoord worden na dat de vragen door de opdrachtgever zijn beantwoord
 
