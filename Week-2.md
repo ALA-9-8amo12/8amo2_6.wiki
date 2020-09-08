@@ -1,10 +1,13 @@
 # Dinsdag
 # Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Interview vragen gemaakt en het interview gedaan. 
 
 **Wat ga je vandaag doen?**
+Behoefteanalyse afronden, Beginnen aan plan van aanpak.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 
 # Raul
