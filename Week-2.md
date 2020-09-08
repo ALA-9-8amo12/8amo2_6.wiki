@@ -24,10 +24,15 @@ Nee
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Vragen helemaal afgerond en Behoefteanalyse individuele versie afgerond
+
 **Wat ga je vandaag doen?**
+
+de groepsversie van Behoefteanalyse afronden en een beginnetje maken aan plan van aanpak
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+geen
 
 # Donderdag
 # Redouan
