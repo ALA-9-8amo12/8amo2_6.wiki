@@ -16,9 +16,15 @@ Nee
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Behoefteanalyse afgerond en het interview gedaan.
+
 **Wat ga je vandaag doen?**
 
+Het maken van de takenlijst.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nog niks.
 
 
 # Ilias
