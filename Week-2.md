@@ -57,7 +57,7 @@ Geen, Nee
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Behoefteanalyse afgerond en het interview gedaan.
+Behoefteanalyse afgerond.
 
 **Wat ga je vandaag doen?**
 
