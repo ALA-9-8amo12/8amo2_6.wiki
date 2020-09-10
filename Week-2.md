@@ -44,9 +44,15 @@ geen
 # Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Behoefte analyse afgerond en ingeleverd 
+
 **Wat ga je vandaag doen?**
 
+Plan van Aanpak afronden en inleveren 
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen, Nee
 
 
 # Raul
