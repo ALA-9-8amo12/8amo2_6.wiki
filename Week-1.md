@@ -22,6 +22,7 @@ Interview vragen gemaakt en begin gemaakt aan de word sjabloon.
 Word sjabloon gebruiken voor mijn behoefteanalyse.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Nog niks op dit moment.
 
 ## Ilias
