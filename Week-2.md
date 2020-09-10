@@ -20,7 +20,7 @@ Behoefteanalyse afgerond en het interview gedaan.
 
 **Wat ga je vandaag doen?**
 
-Het maken van de takenlijst.
+Afronden behoefteanalayse (groepsversie)
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -54,14 +54,18 @@ Plan van Aanpak afronden en inleveren
 
 Geen, Nee
 
-
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Behoefteanalyse afgerond en het interview gedaan.
+
 **Wat ga je vandaag doen?**
+
+Plan van aanpak maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Nog niks.
 
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
