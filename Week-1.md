@@ -14,10 +14,13 @@ Uploaden naar Github
 Geen 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
+Interview vragen gemaakt en begin gemaakt aan de word sjabloon.
 
 **Wat ga je vandaag doen?**
+Word sjabloon gebruiken voor mijn behoefteanalyse.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nog niks op dit moment.
 
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
