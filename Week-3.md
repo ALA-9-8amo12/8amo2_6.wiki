@@ -14,7 +14,7 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Ilias
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 Sinds de vorige standup heb ik aan de individuele versie van plan van aanpak gewerkt
