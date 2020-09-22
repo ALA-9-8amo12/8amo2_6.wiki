@@ -23,9 +23,15 @@ Geen, Alleen extra tijd nodig
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Plan van aanpak groepsversie helemaal afgemaakt
+
 **Wat ga je vandaag doen?**
 
+Beginnen met functioneel ontwerp en zorgen dat ik die af krijg
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 # Donderdag
 
