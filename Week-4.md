@@ -2,10 +2,15 @@
 
 # Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Niks, Ik dacht namelijk dat we deze week pas aan Functioneel Ontwerp gingen werken.
 
 **Wat ga je vandaag doen?**
 
+Functioneel Ontwerp maken Individueel en daarna Groepsversie
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen, Alleen extra tijd nodig
 
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
