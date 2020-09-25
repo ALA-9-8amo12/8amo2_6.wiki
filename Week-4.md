@@ -58,8 +58,12 @@ Geen
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Begonnen met functioneel ontwerp
+
 **Wat ga je vandaag doen?**
+
+Functioneel ontwerp afmaken, de individuele versie
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-
+Dat groepsversie van functioneel ontwerp iets meer tijd nodig heeft
