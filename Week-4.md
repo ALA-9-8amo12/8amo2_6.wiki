@@ -16,7 +16,11 @@ Geen, Alleen extra tijd nodig
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Plan van aanpak (groepsversie) afgerond
+
 **Wat ga je vandaag doen?**
+
+Technisch ontwerp maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -51,7 +55,11 @@ Geen
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Technisch ontwerp gemaakt
+
 **Wat ga je vandaag doen?**
+
+Verder werken aan technisch ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
