@@ -55,11 +55,11 @@ Geen
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Technisch ontwerp gemaakt
+Technisch ontwerp gemaakt (perongeluk) want eerst had ik mijn functioneel ontwerp moeten maken
 
 **Wat ga je vandaag doen?**
 
-Verder werken aan technisch ontwerp
+Functioneel ontwerp maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
