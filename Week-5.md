@@ -3,9 +3,15 @@
 # Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Technisch Ontwerp aan het maken, Functioneel Ontwerp Groepsversie maken.
+
 **Wat ga je vandaag doen?**
 
+Technisch Ontwerp afronden en groepsversie functioneel ontwerp/technisch ontwerp inleveren
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
 
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -24,4 +30,6 @@ Bezig met functioneel ontwerp
 Functioneel ontwerp afronden en beginnen met groepsversie
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen.
 
