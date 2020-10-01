@@ -16,7 +16,11 @@ Geen, Nee
 # Raul Fernandez van Dijk
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Gewerkt aan individuele plan van aanpak en ook ingeleverd
+
 **Wat ga je vandaag doen?**
+
+Beginnen aan groepsversie plan van aanpak
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
