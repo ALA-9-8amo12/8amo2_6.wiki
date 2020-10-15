@@ -16,9 +16,15 @@ Geen
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Functioneel ontwerp helemaal afgerond en een beginnetje gemaakt aan Technischontwerp
+
 **Wat ga je vandaag doen?**
 
+Technisch ontwerp afmaken en inleveren
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 # Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
