@@ -10,11 +10,11 @@
 # Ilias
 **Wat heb je sinds de vorige stand-up gedaan? **
 
-Technisch ontwerp afgemaakt en Ontwikkelomgeving afgemaakt de individuele versie
+Technisch ontwerp afgemaakt
 
 **Wat ga je vandaag doen? **
 
-De 2 groepsversies inleveren, van zowel technisch ontwerp als ontwikkelomgeving
+De groepsversie inleveren van functioneel ontwerp 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -36,12 +36,18 @@ geen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Ilias
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Begonnen met het maken van de ontwikkelomgeving
 
 **Wat ga je vandaag doen? **
 
+ontwikkelomgeving afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
