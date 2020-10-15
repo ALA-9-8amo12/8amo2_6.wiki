@@ -7,12 +7,19 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Ilias
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+de groepsversie van Ontwikkelomgeving afgemaakt.
+
 
 **Wat ga je vandaag doen? **
 
+alle individuele als groepsversies afmaken en inleveren
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
@@ -30,12 +37,18 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Ilias
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Alles afgemaakt en ingeleverd van zowel groepsversies als individuele versies
 
 **Wat ga je vandaag doen? **
 
+Wiki bijwerken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
