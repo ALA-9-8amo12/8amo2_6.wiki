@@ -27,12 +27,15 @@ geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 n.v.t
 
 **Wat ga je vandaag doen?**
+
 Bespreken wie wat maakt en welke design patroon we samen aanhouden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Geen op dit moment
 
 # Donderdag
