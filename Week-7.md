@@ -42,11 +42,11 @@ Project is af
 # Donderdag
 
 # Redouan
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Project is af
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Project is af
 
@@ -59,7 +59,7 @@ Project is af
 
 Project is af
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Project is af
 
@@ -68,11 +68,11 @@ Project is af
 Project is af
 
 # Raul
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Project is af
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Project is af
 
