@@ -1,59 +1,81 @@
 # Dinsdag
 
-# Naam
+# Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Project is af
 
 **Wat ga je vandaag doen?**
 
+Project is af
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
 
 # Ilias
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-Technisch ontwerp afgemaakt
+Project is af
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
-De groepsversie inleveren van functioneel ontwerp 
+Project is af
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
+
+# Raul
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Project is af
+
+**Wat ga je vandaag doen?**
+
+Project is af
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-geen
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Project is af
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Redouan
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Project is af
+
+**Wat ga je vandaag doen?**
+
+Project is af
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
 
 # Ilias
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-Begonnen met het maken van de ontwikkelomgeving
+Project is af
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
-ontwikkelomgeving afmaken
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
--
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
+Project is af
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Project is af
 
+# Raul
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Project is af
+
+**Wat ga je vandaag doen?**
+
+Project is af
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
