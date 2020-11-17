@@ -23,7 +23,7 @@ zorgen dat er een groot stuk af is.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
--
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
