@@ -2,9 +2,15 @@
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Niks
+
 **Wat ga je vandaag doen?**
 
+Bespreken over ontwerp Applicatie(Splash Screen en Dashboard), Fonts en huisstijlen kiezen, versie kiezen AND.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
 
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
