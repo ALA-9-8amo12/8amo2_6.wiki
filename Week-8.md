@@ -15,9 +15,15 @@ Geen
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+besproken hoe we het gaan aanpakken. Kleuren, lettertype etc.
+
 **Wat ga je vandaag doen?**
 
+zorgen dat er een groot stuk af is.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
