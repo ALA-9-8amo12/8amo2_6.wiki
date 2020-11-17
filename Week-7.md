@@ -1,60 +1,81 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Redouan
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Project is af
+
+**Wat ga je vandaag doen?**
+
+Project is af
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
 
 # Ilias
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-de groepsversie van Ontwikkelomgeving afgemaakt.
+Project is af
 
+**Wat ga je vandaag doen?**
 
-**Wat ga je vandaag doen? **
+Project is af
 
-alle individuele als groepsversies afmaken en inleveren
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
+
+# Raul
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Project is af
+
+**Wat ga je vandaag doen?**
+
+Project is af
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
--
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Project is af
 
 # Donderdag
 
-# Naam
+# Redouan
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Project is af
 
 **Wat ga je vandaag doen? **
 
+Project is af
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
 
 # Ilias
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-Alles afgemaakt en ingeleverd van zowel groepsversies als individuele versies
-
-**Wat ga je vandaag doen? **
-
-Wiki bijwerken
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
--
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+Project is af
 
 **Wat ga je vandaag doen? **
 
+Project is af
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Project is af
 
+# Raul
+**Wat heb je sinds de vorige stand-up gedaan? **
+
+Project is af
+
+**Wat ga je vandaag doen? **
+
+Project is af
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Project is af
