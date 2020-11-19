@@ -42,7 +42,7 @@ Geen op dit moment
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-overlegd over uiterlijk en etc.
+Overlegd over uiterlijk en Font en Versie.
 
 **Wat ga je vandaag doen?**
 
@@ -59,11 +59,11 @@ Alles besproken, betreft fonts, kleuren, aanpak etc.
 
 **Wat ga je vandaag doen?**
 
-heel groot deel maken van de layout.
+Heel groot deel maken van de layout.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-geen
+Geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
