@@ -67,8 +67,11 @@ Geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Besproken wie wat gaat doen en welke design we aanhouden
 
 **Wat ga je vandaag doen?**
+
 Beginnetje Menu & splashscreen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
