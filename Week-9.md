@@ -15,9 +15,15 @@ Nee
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+splashscreen en home helemaal klaar, design als eisen
+
 **Wat ga je vandaag doen?**
 
+firebase project starten en toevoegen aan applicatie.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -44,9 +50,15 @@ Nee
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Firebase aangemaakt en toegevoegd
+
 **Wat ga je vandaag doen?**
 
+zorgen dat de data in firebase komt te staan
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -73,9 +85,15 @@ Nee
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+een deel van de data toegevoegd en gekeken wat de beste manier van opslaan is.
+
 **Wat ga je vandaag doen?**
 
+code schrijven voor het ophalen van de data.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
