@@ -75,3 +75,5 @@ Besproken wie wat gaat doen en welke design we aanhouden
 Beginnetje Menu & splashscreen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
