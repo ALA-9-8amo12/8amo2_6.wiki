@@ -2,9 +2,15 @@
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Oefenen af gerond
+
 **Wat ga je vandaag doen?**
 
+Examens Maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
 
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -25,9 +31,15 @@
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Examens Gemaakt
+
 **Wat ga je vandaag doen?**
 
+Verder met Spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
 
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
