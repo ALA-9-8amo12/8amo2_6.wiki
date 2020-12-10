@@ -15,9 +15,15 @@ Geen
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+oefenen afgerond inclusief layout
+
 **Wat ga je vandaag doen?**
 
+beginnetje maken aan spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -44,9 +50,15 @@ Geen
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+beginnetje gemaakt aan spelen
+
 **Wat ga je vandaag doen?**
 
+spelen verder maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
