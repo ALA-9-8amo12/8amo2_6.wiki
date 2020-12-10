@@ -72,9 +72,15 @@ geen
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Verder werken aan Spelen
+
 **Wat ga je vandaag doen?**
 
+Verder werken aan Spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 ## Ilias
 **Wat heb je sinds de vorige stand-up gedaan?**
