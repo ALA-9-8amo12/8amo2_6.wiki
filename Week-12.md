@@ -1,5 +1,22 @@
 # Maandag
-## Naam
+## Redouan
+**Wat is af? En wat moet nog gedaan worden deze week?**
+
+Vanaf SplashSreen tot en met Spelen, Spelen wat mooier maken.
+
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Niet veel mijn taken waren al afgerond
+
+**Wat ga je vandaag doen?**
+
+Puntjes op de I zetten 
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen
+
+## Ilias
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -8,16 +25,7 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat is af? En wat moet nog gedaan worden deze week?**
-
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
+## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -28,7 +36,7 @@
 
 
 # Dinsdag
-## Naam
+## Redouan
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -37,7 +45,7 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Ilias
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -46,7 +54,7 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 **Wat heb je sinds de vorige stand-up gedaan?**
