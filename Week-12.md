@@ -19,11 +19,19 @@ Geen
 ## Ilias
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+spelen is af, uitleg moet nog gemaakt worden
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+nieuwe android dingen geleerd.
 
 **Wat ga je vandaag doen?**
 
+bespreken hoe we het gaan afronden
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+-
 
 ## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
@@ -48,9 +56,15 @@ Geen
 ## Ilias
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+spelen is af, uitleg moet nog gemaakt worden
+
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+nieuwe android dingen geleerd.
+
 **Wat ga je vandaag doen?**
+
+bespreken hoe we het gaan afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
