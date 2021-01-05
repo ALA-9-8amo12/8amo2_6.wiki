@@ -27,12 +27,16 @@ geen
 
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Splashscreen afgerond en klaar, het design moet nog wel verbeterd worden
 
 **Wat ga je vandaag doen?**
+
 Kleine schoonheidsfoutjes verbeteren en firebase koppelen met de app.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+n.v.t
 
 
 # Dinsdag
