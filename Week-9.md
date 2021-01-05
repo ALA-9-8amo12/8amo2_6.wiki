@@ -104,7 +104,11 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Firebase data toegevoegd en tot een conclusie gekomen hoe we het beste de data kunnen opslaan
+
 **Wat ga je vandaag doen?**
+
+Verder met spelen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
