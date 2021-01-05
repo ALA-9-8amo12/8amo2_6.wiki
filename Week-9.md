@@ -69,10 +69,15 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+firebase gestart, alleen nog niet af. (nog niet tot conclusie gekomen hoe we het beste kunnen aanpakken)
+
 **Wat ga je vandaag doen?**
+
+Verder met firebase
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+n.v.t
 
 # Donderdag
 ## Redouan
@@ -112,4 +117,5 @@ Verder met spelen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+n.v.t
 
