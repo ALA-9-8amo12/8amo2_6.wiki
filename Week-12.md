@@ -36,11 +36,19 @@ geen
 ## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+Spelen afgerond, er moeten nog wel wat foutjes worden opgelost
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Aan spelen gewerkt
 
 **Wat ga je vandaag doen?**
 
+Foutjes oplossen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+n.v.t
 
 
 # Dinsdag
