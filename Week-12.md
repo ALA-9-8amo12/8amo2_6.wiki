@@ -31,7 +31,7 @@ bespreken hoe we het gaan afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
--
+geen
 
 ## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
@@ -67,6 +67,8 @@ nieuwe android dingen geleerd.
 bespreken hoe we het gaan afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 ## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
