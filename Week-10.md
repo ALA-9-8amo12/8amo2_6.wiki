@@ -28,7 +28,7 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Begonnen met spelen
+Verder gewerkt aan spelen (Ook veel research gedaan naar android)
 
 **Wat ga je vandaag doen?**
 
