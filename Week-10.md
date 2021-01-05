@@ -28,9 +28,15 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Begonnen met spelen
+
 **Wat ga je vandaag doen?**
 
+Verder met het maken van spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+n.v.t
 
 
 # Dinsdag
@@ -63,10 +69,15 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+geholpen met oefenen en verder gewerkt aan spelen.
+
 **Wat ga je vandaag doen?**
+
+Verder met spelen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+n.v.t
 
 # Donderdag
 ## Redouan
@@ -98,8 +109,14 @@ geen
 ## Raul
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+geholpen met oefenen en verder gewerkt aan spelen.
+
 **Wat ga je vandaag doen?**
 
+Verder met spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+n.v.t
 
 
