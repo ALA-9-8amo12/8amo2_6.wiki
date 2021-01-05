@@ -81,8 +81,16 @@ geen
 ## Raul
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+Spelen is klaar
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Aan spelen gewerkt
 
 **Wat ga je vandaag doen?**
 
+Kijken of ik de rest nog kan helpen, het meeste is al gedaan
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+n.v.t
