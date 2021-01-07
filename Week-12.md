@@ -55,11 +55,19 @@ n.v.t
 ## Redouan
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+Uitleg design gemaakt
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Overige Pagina's zijn af
 
 **Wat ga je vandaag doen?**
 
+Aan uitleg pagina beginnen.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 ## Ilias
 **Wat is af? En wat moet nog gedaan worden deze week?**
