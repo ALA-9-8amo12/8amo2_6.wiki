@@ -2,11 +2,11 @@
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-
+Niks, Was vakantie
 
 **Wat ga je vandaag doen?**
 
-
+Uitleg Realiseren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -31,7 +31,11 @@ Nee
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Uitleg Realiseren
+
 **Wat ga je vandaag doen?**
+
+Uitleg Realiseren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -56,7 +60,11 @@ Nee
 ## Redouan
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Uitleg Realiseren
+
 **Wat ga je vandaag doen?**
+
+Uitleg Realiseren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -75,5 +83,3 @@ Nee
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
